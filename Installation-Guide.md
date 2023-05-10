@@ -12,7 +12,7 @@ Firstly install the following applications:
 
 **Note:** Commands started with $ are executed on terminal without super user (sudo).
 
-### 2. Create Workspace directory:
+### 2. Create workspace folder:
 Use the commands below to create and access the new folder:
 
     $ mkdir workspace
