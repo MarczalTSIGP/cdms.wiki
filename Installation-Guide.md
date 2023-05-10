@@ -121,7 +121,10 @@ To finish this installation guide, perform a login on the application using the 
 **password:** _123456_
 
 
-Before you start developing to the app we strongly recommend you read the [Tips and Hints](#).
+
+# Before start developing
+
+To improve your knowledge about the application we strongly recommend you to read the [Tips and Hints](#). 
 
 
 # To contribute
