@@ -1,4 +1,7 @@
+# Installation Guide
+
 This guide will help you configure and run cdms locally on your computer.
+
 
 ### 1. Requirements
 
@@ -118,7 +121,10 @@ To finish this installation guide, perform a login on the application using the 
 **password:** _123456_
 
 Now your local version of cdms is current running.     
-we strong recomendly you read the [Tips and Hints](#) page before contribute to the app. 
+
+
+
+###### Before you start developing to the app we strongly recommend you read the [Tips and Hints](#).
 
 
 
