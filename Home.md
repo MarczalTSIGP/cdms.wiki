@@ -17,10 +17,6 @@ Thanks for joining us on this journey!
 - ### [Tips and Hints](#) 
 
 
-## What is the CDMS?
-  
-
-
 ## Maintainers    
 [Diego Marczal](https://github.com/dmarczal)
 
