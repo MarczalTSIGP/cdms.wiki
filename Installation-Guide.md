@@ -124,7 +124,7 @@ Now your local version of cdms is current running.
 
 
 
-###### Before you start developing to the app we strongly recommend you read the [Tips and Hints](#).
+> Before you start developing to the app we strongly recommend you read the [Tips and Hints](#).
 
 
 
