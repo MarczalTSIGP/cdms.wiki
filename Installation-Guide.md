@@ -1,7 +1,4 @@
-# Installation Guide
-
 This guide will help you configure and run cdms locally on your computer.
-
 
 ### 1. Requirements
 
