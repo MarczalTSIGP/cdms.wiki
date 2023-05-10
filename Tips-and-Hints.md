@@ -79,7 +79,7 @@ Doing this, you ensure the application integrity before you start contribute to 
 
 	docker compose run --rm tests rails test test/controllers/users/dashboard_controller_test.rb:13
     
-In this example, the tests container will only run the tests describled on _line 13_ of _dashboard_controller_test.rb_.    
+In this example, the tests container will only run the tests describled on `line 13` of `dashboard_controller_test.rb`.    
 
 **Run Multiples Tests Files:** As well, you can perform a multiple file tests running the command bellow: 
 
