@@ -113,19 +113,15 @@ In your browser access **localhost** through the port **:3000**
 
 * [http://localhost:3000](http://localhost:3000) 
 
-### 12. Login in the application:
+### 12. Login in the application
 
 To finish this installation guide, perform a login on the application using the following credentials:
 
-**username:** _admin@utfpr.edu.br_   
+> **username:** _admin@utfpr.edu.br_   
 **password:** _123456_
 
-Now your local version of cdms is current running.     
 
-
-
-> Before you start developing to the app we strongly recommend you read the [Tips and Hints](#).
-
+Before you start developing to the app we strongly recommend you read the [Tips and Hints](#).
 
 
 # To contribute
