@@ -1,5 +1,7 @@
 # Welcome to the CDMS wiki!
 
+## About the Project
+
 If you are new to the Certificate and Declaration Management System, a software designed to help colleges manage certificates and statements, we recommend you start with our installation guides. 
 
 These guides will walk you through the process of setting up the system, ensuring that you have everything you need to get started. 
