@@ -13,7 +13,7 @@ We also welcome contributions to this wiki - check out our "Contribute to the Wi
 And if you need more instructions, we recommend checking out Tips and Hints.     
 Thanks for joining us on this journey!
 
-- ### [Installation Guides](https://github.com/TSIDW5/cdms/wiki/1.-Download-and-run)
+- ### [Installation Guide](https://github.com/TSIDW5/cdms/wiki/1.-Download-and-run)
 - ### [Contribute to the App](https://github.com/TSIDW5/cdms/wiki/2.-Contribute-to-the-app)
 - ### [Contribute to the Wiki](#)
 - ### [Tips and Hints](#) 
