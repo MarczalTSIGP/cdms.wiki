@@ -122,7 +122,7 @@ To finish this installation guide, perform a login on the application using the 
 
 
 
-# Before start developing
+### Before start developing
 
 To improve your knowledge about the application we strongly recommend you to read the [Tips and Hints](#). 
 
