@@ -1,24 +1,31 @@
 We hope you are interested in contributing to **CDMS project**.    
 We are waiting for you!
 
+## Setup your own repository
+
 ### 1. Fork
-Access https://github.com/TSIDW5/cmds and fork it.
+Access https://github.com/MarczalTSIGP/cdms and fork it.
+
 
 ### 2. Getting your fork
 Access your git profile and find the cmds repository.
+
 
 ### 3. Cloning your fork
 Clone the project in a folder of your preference to start developing:
 
     $ git clone https://github.com/yourUser/cmds.git
+    
 
 ### 4. Enter in your fork
 
     $ cd cdms
+    
 
 ### 5. Adding reference to main CDMS repository
 
-    $ git remote add upstream https://github.com/TSIDW5/cdms.git
+    $ git remote add upstream https://github.com/MarczalTSIGP/cdms.git
+    
 
 ### 6. Show all repositories in your git instance with this command:
 
@@ -28,15 +35,17 @@ Result will show remotes like this:
 
     origin	git@github.com:yourUser/cdms.git (fetch)
     origin	git@github.com:yourUser/cdms.git (push)
-    upstream	git@github.com:TSIDW5/cdms.git (fetch)
-    upstream	git@github.com:TSIDW5/cdms.git (push)
+    upstream	git@github.com:MarczalTSIGP/cdms.git (fetch)
+    upstream	git@github.com:MarczalTSIGP/cdms.git (push)
 
 Where:
 
-1. The **origin** is your fork. So, you have read and write access on this remote.
-2. The **upstream** is the reference to main CDMS repository. So, you only have read access on this remote.
+ - The **origin** is your fork. So, you have read and write access on this remote.   
+ - The **upstream** is the reference to main CDMS repository. So, you only have read access on this remote.
 
 ## Developing your contribution
+
+
 
 ### 1. Go to the master branch
 
