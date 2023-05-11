@@ -1,18 +1,21 @@
 We hope you are interested in contributing to **CDMS project**.    
 We are waiting for you!
 
-## Setup your own repository
+**Note:** If you're a student from DW5, and you github account is setup as contribute on cdms contributor page, 
+after the [Instalation Guide](https://github.com/lucasgeron/cdms/wiki/Installation-Guide) you can go ahead to step [Developing your Contribution](#), otherwhise, you must setup your own repository to contribute to the app, and finish you environment setup as discribled on instilation guide.
+
+
+## Setup your repository
+
+Follow the next step only if your github account are't setup as autorized contributor page. 
 
 ### 1. Fork
-Access https://github.com/MarczalTSIGP/cdms and fork it.
+
+Visit https://github.com/MarczalTSIGP/cdms and fork it.
 
 
-### 2. Getting your fork
-Access your git profile and find the cmds repository.
-
-
-### 3. Cloning your fork
-Clone the project in a folder of your preference to start developing:
+### 2. Cloning your fork
+Visit your git profile and find the cmds repository, than clone the project in a folder of your preference to start developing:
 
     $ git clone https://github.com/yourUser/cmds.git
     
@@ -46,7 +49,6 @@ Where:
 ## Developing your contribution
 
 
-
 ### 1. Go to the master branch
 
     $ git checkout master
@@ -56,29 +58,25 @@ Where:
     $ git pull upstream master && git push origin master
 
 ### 3. Create a branch to develop your contributions.
-Define a name that reminds what you are developing.
+
+Define a name that reminds what you are developing using the recomendations of [Commom Commits]().
 
     $ git checkout -b name-your-branch
+    
+### 4. Develop your code
 
-### 4. Run the commands to check the code quality.
+Develop your code as you want, than, write the tests about what you developed. 
+Ensure that all tests are green and running sucessfuly. 
+
+
+### 4. Run code quality.
+
+To check full details about code quality, visit [Tips and Hints # Check the Code Quality](https://github.com/lucasgeron/cdms/wiki/Tips-and-Hints#check-the-code-quality)
 
 **Note: If the container is up and runing change `run --rm` to `exec`**
 
-Ruby code:
-    
-    $ docker-compose run --rm web bundle exec rubocop
+  	 $ docker-compose run --rm web bundle exec rubocop && docker-compose run --rm web yarn run lint && docker-compose run --rm web bundle exec brakeman --ignore-config config/brakeman.ignore && docker-compose run --rm web bundle exec rubycritic --format console
 
-JS code:
-    
-    $ docker-compose run --rm web yarn run lint
-
-Brakeman
-
-    $ docker-compose run --rm web bundle exec brakeman --ignore-config config/brakeman.ignore
-
-Rubycritic
-
-    $ docker-compose run --rm web bundle exec rubycritic --format console
 
 ### 5. Run the tests and check if all tests are green.
 
