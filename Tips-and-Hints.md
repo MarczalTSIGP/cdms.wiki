@@ -182,9 +182,37 @@ Feel free to edit your own aliases and custom functions.
 
 
 
-## Best Pratices with commom Commits
+## Best pratices for Developing
 
 
+| Type | MUST be used when a commit |
+| -------- | -------- |
+| feat | Adds a new feature to your application or library. |
+| fix | Represents a bug fix for your application. |
+| refactor | Represents a refactored code that neither fixes a bug nor adds a feature |
+| docs | Represents a updates to documentation such as a the README or other markdown files
+| test |  represents a including new or correcting previous tests |
+
+**Note:** instructions based on the [The Angular Convention](https://github.com/angular/angular/blob/22b96b9/CONTRIBUTING.md#type).
+
+According to the table above, create a branch to develop your contributions using this pattern.
+
+`ISSUE_NUMBER` / `TYPE` / `DESCRIPTION`   
+
+**Example**: `49/feat/change-factories-to-use-faker`
+
+
+###  Convetional Commits
+
+The commit message should be structured as follows:
+
+    <type> [optional scope]: <description>
+
+    [optional body]
+
+    [optional footer]
+
+Read more about it at [conventionalcommits.org](https://www.conventionalcommits.org/pt-br/v1.0.0/).
 
 
 # To contribute
