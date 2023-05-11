@@ -130,3 +130,8 @@ Pull Request (PR) is used after developing to send a request to add contribution
 ### 7. Open a pull request
 
 Open a pull request by clicking the Create pull request button. This allows the repo's maintainers to review your contribution. From here, they can merge it if it is good, or they may ask you to make some changes.
+
+
+## To contribute to the Wiki
+
+If you have interesting to contribute for the Wiki of this project, please access [Contribute to the Wiki](#).
