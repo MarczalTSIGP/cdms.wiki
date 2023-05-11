@@ -1,10 +1,6 @@
 We hope you are interested in contributing to **Wiki CDMS project**.    
 We are waiting for you!
 
-
-## Setup your repository
-
-
 ### 1. Fork the project
 
 The first step is to fork the project as describled on [Contribute to the App # Setup your repository](https://github.com/lucasgeron/cdms/wiki/Contribute-to-the-App#setup-your-repository).
