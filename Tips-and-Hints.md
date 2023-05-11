@@ -73,8 +73,9 @@ the output should be something like this:
     
 Doing this, you ensure the application integrity before you start contribute to project.
 
-Tips to run Tests
 ----
+
+**TIPS TO RUN TESTS**
 
 
 **Run Specify Test:** If you are developing some feature and needs to test's a specify method, you can run the command bellow setting the desire variables. 
