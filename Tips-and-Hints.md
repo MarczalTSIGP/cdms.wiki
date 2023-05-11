@@ -109,6 +109,26 @@ To run system tests watching it perform on a browser you must run command as thi
 
 **Note:** The tests normally is extremely fast. Consider to keep VNC View window open, or add some sleep time in your test.
 
+## Check the code quality
+
+**Note: If the container is up and runing change `run --rm` to `exec`**
+
+**Ruby code:**
+    
+    $ docker compose run --rm web bundle exec rubocop
+
+**JS code:**
+    
+    $ docker compose run --rm web yarn run lint
+
+**Brakeman:**
+
+    $ docker compose run --rm web bundle exec brakeman --ignore-config config/brakeman.ignore
+
+**Rubycritic:**
+
+    $ docker compose run --rm web bundle exec rubycritic --format console
+
 
 ## Populate the application
 
