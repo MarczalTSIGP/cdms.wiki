@@ -36,7 +36,7 @@ the output should be something like this:
 
 ----
 
-to run **system tests**, start the **selenium** container running:
+To run **system tests**, start the **selenium** container running:
 
 	docker compose up selenium -d 
     
