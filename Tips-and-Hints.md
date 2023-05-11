@@ -122,7 +122,9 @@ After download and install the VNC Viewer, start up the **selenium** container.
 Then, add a new conection to `localhost:5900` to your VNC Viewer.
 
 Next, connect to the host you created using the password: `secret`.    
-If it all works you should see a black screen with a white ubuntu logo as background.
+If it all works you should see a black screen with a white ubuntu logo as background as the image bellow
+
+![VNC View conected hosted example](https://i.ibb.co/KzX05Lt/Screenshot-1.jpg).
 
 **Note:** to a better perfomance, avoid to run many tests at same time.
 
