@@ -134,4 +134,4 @@ Open a pull request by clicking the Create pull request button. This allows the 
 
 ## To contribute to the Wiki
 
-If you have interesting to contribute for the Wiki of this project, please access [Contribute to the Wiki](#).
+If you have interesting to contribute for the Wiki of this project, please access [Contribute to the Wiki](https://github.com/lucasgeron/cdms/wiki/Contribute-to-the-Wiki).
