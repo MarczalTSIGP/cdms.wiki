@@ -3,8 +3,7 @@ We are waiting for you!
 
 ### 1. Fork the project
 
-The first step is to fork the project as describled on [Contribute to the App # Setup your repository](https://github.com/lucasgeron/cdms/wiki/Contribute-to-the-App#setup-your-repository).
-
+The first step is to fork the project as describled on [Setup your repository](https://github.com/lucasgeron/cdms/wiki/Contribute-to-the-App#setup-your-repository).
 
 
 ### 2. Cloning The Wiki
@@ -13,18 +12,18 @@ Run the command bellow to clone the **your cdms wiki project**
 
 If you have ssh set up with git, to clone the cdms project run:
 
-$ git@github.com:YouUser/cdms.wiki.git
+	$ git@github.com:YouUser/cdms.wiki.git
 
 otherwise
 
-$ git clone https://github.com/YouUser/cdms.wiki.git
+	$ git clone https://github.com/YouUser/cdms.wiki.git
 
 
 ### 3. Access the wiki folder
 
 Access the Wiki folder:
 
-$ cd cdms.wiki    
+	$ cd cdms.wiki    
 
 ### 5. Adding reference to main CDMS repository
 
@@ -74,7 +73,6 @@ Develop your Wiki pages and updates as you want.
     $ git commit -m "message"
     
     
-
 ### 12. Submit changes to the CDMS Repositoty
 
 When you're ready to submit, you need to open an issue [cdms issues page](https://github.com/MarczalTSIGP/cdms/issues) and provide the following:
@@ -82,7 +80,7 @@ When you're ready to submit, you need to open an issue [cdms issues page](https:
 Link to your repository.
 Description to the change you've done.
 
-### 13. Reviewing Changes
+### 13. Reviewing Changes (Only Contributors)
 As a core contributor you can review the changes done using:
 
 	git checkout -b yourUser-master
