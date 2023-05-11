@@ -77,13 +77,13 @@ Develop your Wiki pages and updates as you want.
 
 When you're ready to submit, you need to open an issue [cdms issues page](https://github.com/MarczalTSIGP/cdms/issues) and provide the following:
 
-Link to your repository.
-Description to the change you've done.
+- Link to your repository.
+- Description to the change you've done.
 
 ### 13. Reviewing Changes (Only Contributors)
 As a core contributor you can review the changes done using:
 
-	git checkout -b yourUser-master
+	git checkout -b review-master
 	git pull https://github.com/yourUser/cdms.wiki.git master
 
 
