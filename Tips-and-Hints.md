@@ -215,6 +215,6 @@ The commit message should be structured as follows:
 Read more about it at [conventionalcommits.org](https://www.conventionalcommits.org/pt-br/v1.0.0/).
 
 
-# To contribute
+## To contribute
 
 If you have interesting to contribute for this project, please access [Contribute to the App](https://github.com/MarczalTSIGP/cdms/wiki/2.-Contribute-to-the-app).
