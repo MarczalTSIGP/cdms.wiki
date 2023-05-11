@@ -50,6 +50,12 @@ Where:
  - The **origin** is your fork. So, you have read and write access on this remote.   
  - The **upstream** is the reference to main CDMS repository. So, you only have read access on this remote.
 
+### 7.  Finish the application setup
+
+Finish you application environments setup following the steps from [Instalattion Guide - Build the Containers](https://github.com/lucasgeron/cdms/wiki/Installation-Guide#5-build-the-containers) 
+
+Once your application is running, you're ready to contribute to the project.
+
 ## Developing your contribution
 
 ### 1. Go to the master branch
