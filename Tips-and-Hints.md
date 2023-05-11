@@ -133,7 +133,7 @@ To populate the application with some random data generated with [Faker](https:/
 **Important:** Make sure to use this command only in development enviroment.
 
 
-## Simplify your docker compose commands 
+## Simplify docker compose commands 
 
 
 Develop with Docker can be stressfull because the long syntax command you must write to run a simple taks.    
