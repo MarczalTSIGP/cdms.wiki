@@ -83,7 +83,7 @@ In **"application.yml"** is necessary setup your `username` and `password` with 
 
 ### 9. Create database
 
-To create the cdms database run:
+To create the **cdms database** run:
 
     $ docker compose run --rm web bundle exec rails db:create
     
@@ -122,7 +122,7 @@ To finish this installation guide, perform a login on the application using the 
 
 ### Before start developing
 
-To improve your knowledge about the application we strongly recommend you to read the [Tips and Hints](#). 
+To improve your knowledge about the application we strongly recommend you to read the [Tips and Hints](https://github.com/lucasgeron/cdms/wiki/Tips-and-Hints). 
 
 
 # To contribute
