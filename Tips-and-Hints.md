@@ -205,7 +205,7 @@ Feel free to edit your own aliases and custom functions.
 
 According to the table above, create a branch to develop your contributions using this pattern.
 
-`ISSUE_NUMBER` / `TYPE` / `DESCRIPTION`   
+`issue_number` / `type` / `issue_description`   
 
 **Example**: `49/feat/change-factories-to-use-faker`
 
