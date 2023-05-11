@@ -1,4 +1,24 @@
 This guide will improve your knowledge and usage about cdms project.
+## Check the code quality
+
+**Note: If the container is up and runing change `run --rm` to `exec`**
+
+**Ruby code:**
+    
+    $ docker compose run --rm web bundle exec rubocop
+
+**JS code:**
+    
+    $ docker compose run --rm web yarn run lint
+
+**Brakeman:**
+
+    $ docker compose run --rm web bundle exec brakeman --ignore-config config/brakeman.ignore
+
+**Rubycritic:**
+
+    $ docker compose run --rm web bundle exec rubycritic --format console
+
 
 
 ## Check application integrity
@@ -87,8 +107,6 @@ As expected, this will run all tests files inside the directed describled above.
 
 ## Watching System Tests
 
-
-
 Trought VNC you can view what is running on the browser during system tests.   
 To do this, you must use some vnc viewers application. We recommend the [RealVNC Viewer](https://www.realvnc.com/pt/connect/download/viewer/)
 
@@ -108,26 +126,6 @@ To run system tests watching it perform on a browser you must run command as thi
     docker composer run --rm -e LAUNCH_BROWER=true tests bundle exec rails test path_to_some_test.rb
 
 **Note:** The tests normally is extremely fast. Consider to keep VNC View window open, or add some sleep time in your test.
-
-## Check the code quality
-
-**Note: If the container is up and runing change `run --rm` to `exec`**
-
-**Ruby code:**
-    
-    $ docker compose run --rm web bundle exec rubocop
-
-**JS code:**
-    
-    $ docker compose run --rm web yarn run lint
-
-**Brakeman:**
-
-    $ docker compose run --rm web bundle exec brakeman --ignore-config config/brakeman.ignore
-
-**Rubycritic:**
-
-    $ docker compose run --rm web bundle exec rubycritic --format console
 
 
 ## Populate the application
