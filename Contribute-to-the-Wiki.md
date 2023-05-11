@@ -96,7 +96,12 @@ As a core contributors you can merge the changes done using:
     git merge --no-ff yourUser-master
     git push origin master
 
-After this, the wiki should be updated successfully.
+After this, the wiki should be updated successfully. 
+
+## About Link References
+
+It's important that you take in mind that this wiki will be hosted on `MarczalTSIGP/cdms`, so when you develop a new page or update a document with a related link in the wiki, you should reference the right path to the project, even when it's not created yet, before the merge.
+
 
 ## To Tips and Hints
 
