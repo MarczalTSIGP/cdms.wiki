@@ -6,18 +6,23 @@ We are waiting for you!
 
 ## Setup your repository
 
-Follow the next step only if your github account are't setup as autorized contributor page. 
+Follow the next step only if your github account aren't set up as authorized contributor page. 
 
 ### 1. Fork
 
 Visit [github.com/MarczalTSIGP/cdms](https://github.com/MarczalTSIGP/cdms) and fork it.
 
-
 ### 2. Cloning your fork
-Visit your git profile and find the cmds repository, than clone the project in a folder of your preference to start developing:
+
+Visit **your github profile** and find the **cmds repository**, than, clone the project in a folder of your preference to start developing:
+
+If you have ssh set up with git, to clone the cdms project run:
+
+    $ git@github.com:YouUser/cdms.git
+
+otherwise
 
     $ git clone https://github.com/yourUser/cmds.git
-    
 
 ### 4. Enter in your fork
 
@@ -47,7 +52,6 @@ Where:
 
 ## Developing your contribution
 
-
 ### 1. Go to the master branch
 
     $ git checkout master
@@ -60,17 +64,16 @@ Where:
 
 Define a name that reminds what you are developing using the recomendations of [Commom Commits]().
 
-    $ git checkout -b name-your-branch
+    $ git checkout -b issue_number/type/issue_description
     
 ### 4. Develop your code
 
-Develop your code as you want, than, write the tests about what you developed. 
-Ensure that all tests are green and running sucessfuly. 
-
+Develop what your branch propose and don't forget to write the tests about what will you implement.
 
 ### 4. Run code quality
 
 To check full details about code quality, visit [Tips and Hints # Check the Code Quality](https://github.com/lucasgeron/cdms/wiki/Tips-and-Hints#check-the-code-quality)
+
 
 **Note: If the container is up and runing change `run --rm` to `exec`**
 
@@ -82,12 +85,11 @@ To check full details about code quality, visit [Tips and Hints # Check the Code
 To check full details about tests, visit [Tips and Hints # Run Tests](https://github.com/lucasgeron/cdms/wiki/Tips-and-Hints#2-run-tests)
 
 **Note:** Is required to **tests** and **selenium** containers be up and running on docker.
+**Hint:** You can run `docker compose up -d` to start all cdms containers.
 
-    $ docker-compose run --rm tests bundle exec rails test
-    $ docker-compose run --rm tests bundle exec rails test:system
+    $ docker compose run --rm tests bundle exec rails test && docker compose exec tests bundle exec rails test:system
 
 All tests should be green and passing before you send a pull request.
-
 
 ## Sending Pull Request
 
