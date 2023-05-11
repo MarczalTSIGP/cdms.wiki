@@ -51,51 +51,49 @@ Where:
  - The **origin** is your fork. So, you have read and write access on this remote.   
  - The **upstream** is the reference to main CDMS repository. So, you only have read access on this remote.
 
-## Developing your contribution
 
-
-### 1. Go to the master branch
+### 7. Go to the master branch
 
     $ git checkout master
 
-### 2. Update the origin and upstream repositories
+### 8. Update the origin and upstream repositories
 
     $ git pull upstream master && git push origin master
 
     
-### 4. Develop your code
+### 9. Develop your code
 
 **Note:** Github Wiki not support branches. You must work on main branch.
 
 Develop your Wiki pages and updates as you want.
 
 
-### 5. Add all changes
+### 10. Add all changes
 
     $ git add .
     
 
-### 6. Commit and set message to define what was done
+### 11. Commit and set message to define what was done
 
     $ git commit -m "message"
     
     
 
-### 7. Submit changes to the CDMS Repositoty
+### 12. Submit changes to the CDMS Repositoty
 
 When you're ready to submit, you need to open an issue [cdms issues page](https://github.com/MarczalTSIGP/cdms/issues) and provide the following:
 
 Link to your repository.
 Description to the change you've done.
 
-#### 8. Reviewing Changes
+#### 13. Reviewing Changes
 As a core contributor you can review the changes done using:
 
 git checkout -b yourUser-master
 git pull https://github.com/yourUser/cdms.wiki.git master
 
 
-### 9. Merging Changes (Only Contributors)
+### 14. Merging Changes (Only Contributors)
 As a core contributors you can merge the changes done using:
 
     git checkout master
