@@ -70,17 +70,21 @@ Define a name that reminds what you are developing using the recomendations of [
 
 Develop what your branch propose and don't forget to write the tests about what will you implement.
 
-### 4. Run code quality
+
+### 5. Start the Tests Container
+
+**Note:** Make sure docker is running on your computer and your terminal is open at the cdms project folder.
+
+	docker compose up tests -d 
+
+### 6. Run code quality
 
 To check full details about code quality, visit [Tips and Hints # Check the Code Quality](https://github.com/lucasgeron/cdms/wiki/Tips-and-Hints#check-the-code-quality)
-
-
-**Note: If the container is up and runing change `run --rm` to `exec`**
 
   	 $ docker-compose run --rm web bundle exec rubocop && docker-compose run --rm web yarn run lint && docker-compose run --rm web bundle exec brakeman --ignore-config config/brakeman.ignore && docker-compose run --rm web bundle exec rubycritic --format console
 
 
-### 5. Run the tests
+### 7. Run the tests
 
 To check full details about tests, visit [Tips and Hints # Run Tests](https://github.com/lucasgeron/cdms/wiki/Tips-and-Hints#2-run-tests)
 
