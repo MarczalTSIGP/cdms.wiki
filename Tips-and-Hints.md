@@ -14,7 +14,10 @@ To ensure the application is stable and every thing should be working we recomen
 
 To run **units tests** run:
 
-    docker compose exec tests rails test
+    docker compose run --rm tests rails test
+
+**Note: If the container is up and runing change `run --rm` to `exec`**
+
     
 the output should be something like this: 
 
