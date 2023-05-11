@@ -1,8 +1,3 @@
-# Tips and Hints
-
-
-
-
 This guide will improve your knowledge and usage about cdms project.
 
 
