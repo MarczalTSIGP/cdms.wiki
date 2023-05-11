@@ -1,8 +1,7 @@
 We hope you are interested in contributing to **CDMS project**.    
 We are waiting for you!
 
-**Note:** If you're a student from DW5, and you github account is setup as contribute on cdms contributor page, 
-after the [Instalation Guide](https://github.com/lucasgeron/cdms/wiki/Installation-Guide) you can go ahead to step [Developing your Contribution](#), otherwhise, you must setup your own repository to contribute to the app, and finish you environment setup as discribled on instilation guide.
+**Note:** If you're a student from DW5, and you github account is setup as contribute on [cdms contributor page](https://github.com/MarczalTSIGP/cdms/graphs/contributors), after the [Instalation Guide](https://github.com/lucasgeron/cdms/wiki/Installation-Guide) you can go ahead to step [Developing your Contribution](#), otherwhise, you must setup your own repository to contribute to the app, and finish you environment setup as discribled on instilation guide recomend.
 
 
 ## Setup your repository
@@ -11,7 +10,7 @@ Follow the next step only if your github account are't setup as autorized contri
 
 ### 1. Fork
 
-Visit https://github.com/MarczalTSIGP/cdms and fork it.
+Visit [github.com/MarczalTSIGP/cdms](https://github.com/MarczalTSIGP/cdms) and fork it.
 
 
 ### 2. Cloning your fork
@@ -69,7 +68,7 @@ Develop your code as you want, than, write the tests about what you developed.
 Ensure that all tests are green and running sucessfuly. 
 
 
-### 4. Run code quality.
+### 4. Run code quality
 
 To check full details about code quality, visit [Tips and Hints # Check the Code Quality](https://github.com/lucasgeron/cdms/wiki/Tips-and-Hints#check-the-code-quality)
 
@@ -78,21 +77,32 @@ To check full details about code quality, visit [Tips and Hints # Check the Code
   	 $ docker-compose run --rm web bundle exec rubocop && docker-compose run --rm web yarn run lint && docker-compose run --rm web bundle exec brakeman --ignore-config config/brakeman.ignore && docker-compose run --rm web bundle exec rubycritic --format console
 
 
-### 5. Run the tests and check if all tests are green.
+### 5. Run the tests
+
+To check full details about tests, visit [Tips and Hints # Run Tests](https://github.com/lucasgeron/cdms/wiki/Tips-and-Hints#2-run-tests)
+
+**Note:** Is required to **tests** and **selenium** containers be up and running on docker.
 
     $ docker-compose run --rm tests bundle exec rails test
     $ docker-compose run --rm tests bundle exec rails test:system
 
+All tests should be green and passing before you send a pull request.
+
+
 ## Sending Pull Request
+
 Pull Request (PR) is used after developing to send a request to add contribution in the main repository. 
+
 
 ### 1. Add all changes
 
     $ git add .
+    
 
 ### 2. Commit and set message to define what was done
 
     $ git commit -m "message"
+    
 
 ### 3. Update your local repository from upstream and send to fork
 
@@ -100,18 +110,22 @@ Pull Request (PR) is used after developing to send a request to add contribution
     $ git pull upstream master
     $ git push origin master
 
+
 ### 4. Rebase your branch
 
     $ git checkout your-branch
     $ git rebase master
+    
 
 ### 5. Send your contribution to your repository
 
     $ git push -u origin your-branch
+    
 
 ### 6. Compare & pull request button
 
   Once you push the changes to your repository, the Compare & pull request button will appear in GitHub. Click on it.
+  
 
 ### 7. Open a pull request
 
