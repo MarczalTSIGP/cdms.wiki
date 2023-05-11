@@ -149,15 +149,15 @@ To deal with this, we strongly recomend to set up aliases bash functions and  th
 
 **Note:** **dce** must recieve the values bettew  **"**   character. It should not work as expect if you run without it. 
 
-#### 1 .Edit ~/.bashrc 
 
-Open your terminal and edit the **~/.bashrc** file. In this example, we will use **nano** as editor. 
+
+To simplify your commands as the table describles, open your terminal and edit the **~/.bashrc** file. In this example, we will use **nano** as editor. 
 
 	$ nano ~./bashrc
 
 Paste the code bellow at the last lines to setup aliases and bash functions
 
-    #CUSTOM ALIASES FOR DOCKER
+    # CUSTOM ALIASES FOR DOCKER
     alias dc="docker compose"
     alias dcr="docker compose run --rm"
     dce() { docker compose exec "$1" bundle exec "$2" }
