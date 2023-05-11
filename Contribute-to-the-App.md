@@ -81,7 +81,7 @@ Develop what your branch propose and don't forget to write the tests about what 
 
 To check full details about code quality, visit [Tips and Hints # Check the Code Quality](https://github.com/lucasgeron/cdms/wiki/Tips-and-Hints#check-the-code-quality)
 
-  	 $ docker-compose run --rm web bundle exec rubocop && docker-compose run --rm web yarn run lint && docker-compose run --rm web bundle exec brakeman --ignore-config config/brakeman.ignore && docker-compose run --rm web bundle exec rubycritic --format console
+  	 $ docker compose run --rm web bundle exec rubocop && docker compose run --rm web yarn run lint && docker compose run --rm web bundle exec brakeman --ignore-config config/brakeman.ignore && docker compose run --rm web bundle exec rubycritic --format console
 
 
 ### 7. Run the tests
