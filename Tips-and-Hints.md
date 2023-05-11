@@ -2,7 +2,7 @@ This guide will improve your knowledge and usage about cdms project.
 ## Check the code quality
 
 To ensure the code quality of the application before you start developing run the commands bellow.    
-**Note: If the container is up and runing change `run --rm` to `exec`**
+**Note:** If the container is up and runing change `run --rm` to `exec`
 
 **Ruby code:**
     
