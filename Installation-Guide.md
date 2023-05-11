@@ -59,7 +59,7 @@ By default, it will work with no changes.
 ### 7. Setup mailer
 
 In this project is used the [mailtrap.io](https://mailtrap.io/) to send emails.   
-In **"application.yml"** is necessary setup your **username** and **password** with your personal mailtrap account data.
+In **"application.yml"** is necessary setup your `username` and `password` with your personal mailtrap account data.
 
 	mailer.from: 'email@email.com'
 	mailer.smtp: 'smtp.mailtrap.io'
