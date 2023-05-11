@@ -18,6 +18,8 @@ Use the commands below to create and access the new folder:
 
 ### 3. Clone the project
 
+**Note:** If you intend to contribute to this project, consider follow [Setup your Repository](https://github.com/lucasgeron/cdms/wiki/Installation-Guide#5-build-the-containers) guide. If you intention is just run the application, follow the steps bellow.
+
 If you have ssh set up with git, to clone the cdms project run:
 
     $ git@github.com:MarczalTSIGP/cdms.git
