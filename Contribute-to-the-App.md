@@ -1,25 +1,26 @@
-We hope you are interested in contributing to **CDMS project**. We are waiting for you!
+We hope you are interested in contributing to **CDMS project**.    
+We are waiting for you!
 
-#### 1. Fork
+### 1. Fork
 Access https://github.com/TSIDW5/cmds and fork it.
 
-#### 2. Getting your fork
+### 2. Getting your fork
 Access your git profile and find the cmds repository.
 
-#### 3. Cloning your fork
+### 3. Cloning your fork
 Clone the project in a folder of your preference to start developing:
 
     $ git clone https://github.com/yourUser/cmds.git
 
-#### 4. Enter in your fork
+### 4. Enter in your fork
 
     $ cd cdms
 
-#### 5. Adding reference to main CDMS repository
+### 5. Adding reference to main CDMS repository
 
     $ git remote add upstream https://github.com/TSIDW5/cdms.git
 
-#### 6. Show all repositories in your git instance with this command:
+### 6. Show all repositories in your git instance with this command:
 
     $ git remote -v
 
@@ -37,20 +38,20 @@ Where:
 
 ## Developing your contribution
 
-#### 1. Go to the master branch
+### 1. Go to the master branch
 
     $ git checkout master
 
-#### 2. Update the origin and upstream repositories
+### 2. Update the origin and upstream repositories
 
     $ git pull upstream master && git push origin master
 
-#### 3. Create a branch to develop your contributions.
+### 3. Create a branch to develop your contributions.
 Define a name that reminds what you are developing.
 
     $ git checkout -b name-your-branch
 
-#### 4. Run the commands to check the code quality.
+### 4. Run the commands to check the code quality.
 
 **Note: If the container is up and runing change `run --rm` to `exec`**
 
@@ -70,7 +71,7 @@ Rubycritic
 
     $ docker-compose run --rm web bundle exec rubycritic --format console
 
-#### 5. Run the tests and check if all tests are green.
+### 5. Run the tests and check if all tests are green.
 
     $ docker-compose run --rm tests bundle exec rails test
     $ docker-compose run --rm tests bundle exec rails test:system
@@ -78,33 +79,33 @@ Rubycritic
 ## Sending Pull Request
 Pull Request (PR) is used after developing to send a request to add contribution in the main repository. 
 
-#### 1. Add all changes
+### 1. Add all changes
 
     $ git add .
 
-#### 2. Commit and set message to define what was done
+### 2. Commit and set message to define what was done
 
     $ git commit -m "message"
 
-#### 3. Update your local repository from upstream and send to fork
+### 3. Update your local repository from upstream and send to fork
 
     $ git checkout master
     $ git pull upstream master
     $ git push origin master
 
-#### 4. Rebase your branch
+### 4. Rebase your branch
 
     $ git checkout your-branch
     $ git rebase master
 
-#### 5. Send your contribution to your repository
+### 5. Send your contribution to your repository
 
     $ git push -u origin your-branch
 
-#### 6. Compare & pull request button
+### 6. Compare & pull request button
 
   Once you push the changes to your repository, the Compare & pull request button will appear in GitHub. Click on it.
 
-#### 7. Open a pull request
+### 7. Open a pull request
 
 Open a pull request by clicking the Create pull request button. This allows the repo's maintainers to review your contribution. From here, they can merge it if it is good, or they may ask you to make some changes.
