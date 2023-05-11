@@ -82,7 +82,7 @@ When you're ready to submit, you need to open an issue [cdms issues page](https:
 Link to your repository.
 Description to the change you've done.
 
-#### 13. Reviewing Changes
+### 13. Reviewing Changes
 As a core contributor you can review the changes done using:
 
 git checkout -b yourUser-master
