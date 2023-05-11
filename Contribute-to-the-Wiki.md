@@ -62,7 +62,6 @@ Where:
 
 Develop your Wiki pages and updates as you want.
 
-
 ### 10. Add all changes
 
     $ git add .
@@ -80,26 +79,15 @@ When you're ready to submit, you need to open an issue [cdms issues page](https:
 - Link to your repository.
 - Description to the change you've done.
 
-### 13. Reviewing Changes (Only Contributors)
-As a core contributor you can review the changes done using:
+### 13. Sending Pull Request
 
-	git checkout -b review-master
-	git pull https://github.com/yourUser/cdms.wiki.git master
+With the `issue_number` and `issue_description` set up, you must create a PR and add your files. 
 
-
-### 14. Merging Changes (Only Contributors)
-As a core contributors you can merge the changes done using:
-
-    git checkout master
-    git merge --no-ff yourUser-master
-    git push origin master
-
-After this, the wiki should be updated successfully. 
+That's all. Soon, the maintender of the project or some student of DW5 will review you issue and include your code if he's been aproved. 
 
 ## About Link References
 
 It's important that you take in mind that this wiki will be hosted on `MarczalTSIGP/cdms`, so when you develop a new page or update a document with a related link in the wiki, you should reference the right path to the project, even when it's not created yet, before the merge.
-
 
 ## To Tips and Hints
 
