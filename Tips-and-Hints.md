@@ -1,24 +1,4 @@
 This guide will improve your knowledge and usage about cdms project.
-## Check the code quality
-
-To ensure the code quality of the application before you start developing run the commands bellow.    
-**Note:** If the container is up and runing change `run --rm` to `exec`.
-
-**Ruby code:**
-    
-    $ docker compose run --rm web bundle exec rubocop
-
-**JS code:**
-    
-    $ docker compose run --rm web yarn run lint
-
-**Brakeman:**
-
-    $ docker compose run --rm web bundle exec brakeman --ignore-config config/brakeman.ignore
-
-**Rubycritic:**
-
-    $ docker compose run --rm web bundle exec rubycritic --format console
 
 ## Check application integrity
 
@@ -87,7 +67,27 @@ the output should be something like this:
     
 Doing this, you ensure the application integrity before you start contribute to project.
 
-----
+## Check the code quality
+
+To ensure the code quality of the application before you start developing run the commands bellow.    
+**Note:** If the container is up and runing change `run --rm` to `exec`.
+
+**Ruby code:**
+    
+    $ docker compose run --rm web bundle exec rubocop
+
+**JS code:**
+    
+    $ docker compose run --rm web yarn run lint
+
+**Brakeman:**
+
+    $ docker compose run --rm web bundle exec brakeman --ignore-config config/brakeman.ignore
+
+**Rubycritic:**
+
+    $ docker compose run --rm web bundle exec rubycritic --format console
+---
 
 **TIPS TO RUN TESTS**
 
