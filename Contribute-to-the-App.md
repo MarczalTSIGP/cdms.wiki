@@ -88,7 +88,7 @@ To check full details about code quality, visit [Tips and Hints # Check the Code
 
 To check full details about tests, visit [Tips and Hints # Run Tests](https://github.com/lucasgeron/cdms/wiki/Tips-and-Hints#2-run-tests)
 
-**Note:** Is required to **tests** and **selenium** containers be up and running on docker.
+**Note:** Is required to **tests** and **selenium** containers be up and running on docker.     
 **Hint:** You can run `docker compose up -d` to start all cdms containers.
 
     $ docker compose run --rm tests bundle exec rails test && docker compose exec tests bundle exec rails test:system
