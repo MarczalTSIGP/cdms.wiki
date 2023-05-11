@@ -111,11 +111,63 @@ To run system tests watching it perform on a browser you must run command as thi
 
 **Note:** The tests normally is extremely fast. Consider to keep VNC View window open, or add some sleep time in your test.
 
-## Populate the application with faker Data 
 
-Simplify your docker compose commands 
+## Populate the application
 
-Best Pratices with commom Commits
+To populate the application with some random data generated with [Faker](https://github.com/faker-ruby/faker).
+
+	docker composer run --rm web rails db:populate 
+    
+**Note:** This command will erase all data from tables and populate with new entries. The output after the run should be something like this:
+
+     ✔ Container cdms-db-1  Running                                                                                    0.0s
+    Running seeds
+    I, [2023-05-11T13:30:09.991574 #1]  INFO -- : Delete documentroles and populate with 8 registers
+    I, [2023-05-11T13:30:17.191214 #1]  INFO -- : Delete users and populate with 30 registers
+    I, [2023-05-11T13:30:17.685034 #1]  INFO -- : Delete audiencemembers and populate with 30 registers
+    I, [2023-05-11T13:30:18.587194 #1]  INFO -- : Delete departments and populate with 30 registers
+    I, [2023-05-11T13:30:19.123683 #1]  INFO -- : Delete departmentmodules and populate with 82 registers
+    I, [2023-05-11T13:30:19.886405 #1]  INFO -- : Delete departmentusers and populate with 84 registers
+    I, [2023-05-11T13:30:23.447819 #1]  INFO -- : Delete departmentmoduleusers and populate with 256 registers
+
+**Important:** Make sure to use this command only in development enviroment.
+
+
+## Simplify your docker compose commands 
+
+
+Develop with Docker can be stressfull because the long syntax command you must write to run a simple taks.    
+To deal with this, we strongly recomend to set up aliases bash functions and  that can reduce the writing systax.
+
+	
+
+|  Original | Simplified |
+| -------- | -------- | 
+| **docker compose** container task_to_run| **dc** container task_to_run  | 
+| **docker compose run --rm** container task_to_run | **dcr** container task_to_run |
+| **dce compose exec** env_variables container **bundle exec** task_to_run | **dce** "env_variables container" "task_to_run"| 
+
+**Note:** **dce** must recieve the values bettew  **"**   character. It should not work as expect if you run without it. 
+
+#### 1 .Edit ~/.bashrc 
+
+Open your terminal and edit the **~/.bashrc** file. In this example, we will use **nano** as editor. 
+
+	$ nano ~./bashrc
+
+Paste the code bellow at the last lines to setup aliases and bash functions
+
+    #CUSTOM ALIASES FOR DOCKER
+    alias dc="docker compose"
+    alias dcr="docker compose run --rm"
+    dce() { docker compose exec "$1" bundle exec "$2" }
+
+To finish, re-open your terminal and it will be working.    
+Feel free to edit your own aliases and custom functions.
+
+
+
+## Best Pratices with commom Commits
 
 
 
