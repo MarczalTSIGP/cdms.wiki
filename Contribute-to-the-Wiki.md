@@ -85,8 +85,8 @@ Description to the change you've done.
 ### 13. Reviewing Changes
 As a core contributor you can review the changes done using:
 
-git checkout -b yourUser-master
-git pull https://github.com/yourUser/cdms.wiki.git master
+	git checkout -b yourUser-master
+	git pull https://github.com/yourUser/cdms.wiki.git master
 
 
 ### 14. Merging Changes (Only Contributors)
