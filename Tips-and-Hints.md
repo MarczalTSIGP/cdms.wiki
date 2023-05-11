@@ -5,13 +5,13 @@ This guide will improve your knowledge and usage about cdms project.
 
 To ensure the application is stable and every thing should be working we recomend you to run applications tests.
 
-#### 1. Start the Tests Container
+### 1. Start the Tests Container
 
 **Note:** Make sure docker is running on your computer and your terminal is open at the cdms project folder.
 
 	docker compose up tests -d 
     
-#### 2. Run Tests
+### 2. Run Tests
 
 To run **units tests** run:
 
