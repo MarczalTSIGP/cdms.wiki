@@ -1,7 +1,7 @@
 We hope you are interested in contributing to **CDMS project**.    
 We are waiting for you!
 
-**Note:** If you're a student from DW5, and you github account is setup as contribute on [cdms contributor page](https://github.com/MarczalTSIGP/cdms/graphs/contributors), after the [Instalation Guide](https://github.com/lucasgeron/cdms/wiki/Installation-Guide) you can go ahead to step [Developing your Contribution](https://github.com/lucasgeron/cdms/wiki/Contribute-to-the-App#developing-your-contribution), otherwhise, you must setup your own repository to contribute to the app, and finish you environment setup as discribled on instilation guide recomend.
+**Note:** If you're a student from DW5, and you github account is setup as contribute on [cdms contributor page](https://github.com/MarczalTSIGP/cdms/graphs/contributors), after the [Instalation Guide](https://github.com/lucasgeron/cdms/wiki/Installation-Guide) you can go ahead to step [Developing your Contribution](https://github.com/lucasgeron/cdms/wiki/Contribute-to-the-App#developing-your-contribution), otherwhise, you must setup your own repository to contribute to the app, and finish you environment setup as discribled on instilation guide.
 
 
 ## Setup your repository
