@@ -37,6 +37,10 @@ To run **system tests**, start the **selenium** container running:
 than, run the command bellow to start views testing:
 
 	docker compose exec tests rails test:system
+
+**Note:** In system tests is recommended to use `exec` further than `run --rm`.    
+While running units tests, the system run a container and perform many tests at once.
+In this case, a connection refused will be trigger if you try to use `rum --rm`, due the many request attemps in a short period of time. 
     
 the output should be something like this:
 
