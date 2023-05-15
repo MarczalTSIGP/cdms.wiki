@@ -22,19 +22,31 @@ Use the commands below to create and access the new folder:
 
 If you have ssh set up with git, to clone the cdms project run:
 
-    $ git@github.com:MarczalTSIGP/cdms.git
+    $ git clone git@github.com:MarczalTSIGP/cdms.git
     
 otherwise    
 
-    $ git clone git@github.com:MarczalTSIGP/cdms.git
+    $ git clone https://github.com/MarczalTSIGP/cdms.git
     
 
 ### 4. Access the project folder
 Access the cdms folder:
 
     $ cd cdms
+    
+**Note:** If you have Ruby installed locally, you may see the following message bellow at this point. However, since the application will run in containers, you do not need to worry about this warning. You can simply ignore it and continue with the installation guide.
+
+    RVM used your Gemfile for selecting Ruby, it is all fine - Heroku does that too,
+    you can ignore these warnings with 'rvm rvmrc warning ignore /home/linux/workspace/cdms/Gemfile'.
+    To ignore the warning for all files run 'rvm rvmrc warning ignore allGemfiles'.
+
+    Unknown ruby interpreter version (do not know how to handle): ~>3.2.
+    
+
 
 ### 5. Build the containers
+
+Before you continue, make sure the Docker is running.
 
 If you are on **Mac OS** or **WLS2**:
 
@@ -44,9 +56,9 @@ If you are on **Linux**:
 
     $ docker build --build-arg USER_ID=$(id -u) --build-arg GROUP_ID=$(id -g) .
     
-**Note:** It ensures that the user who builds the container has the same user and group IDs as the user who is building the image. 
+**Note:** The command above ensures that the user who builds the container has the same user and group IDs as the user who is building the image. 
 
-    
+
 
 ### 6. Setup env variables
 
@@ -54,21 +66,22 @@ Create a file **"application.yml"** using the example **"application.yml.example
 
     $ cp config/application.yml.example config/application.yml
 
-If necessary, change **username**, **password** and **host**.     
+If necessary, change  **username**, **password** and **host** from database settings.     
 By default, it will work with no changes.
 
 
-### 7. Setup mailer
+### 7. Setup mailer (Optional)
 
 In this project is used the [mailtrap.io](https://mailtrap.io/) to send emails.   
-In **"application.yml"** is necessary setup your `username` and `password` with your personal mailtrap account data.
+
+In **"config/application.yml"** is necessary setup your `USERNAME` and `PASSWORD` with your personal mailtrap account data.
 
 	mailer.from: 'email@email.com'
 	mailer.smtp: 'smtp.mailtrap.io'
 	mailer.smtp.port: '2525'
 	mailer.smtp.domain: 'smtp.mailtrap.io'
-	mailer.smtp.username: 'username'
-	mailer.smtp.password: 'password'
+	mailer.smtp.username: 'USERNAME'
+	mailer.smtp.password: 'PASSWORD'
 	mailer.smtp.authentication: 'cram_md5'
     
 
@@ -117,11 +130,12 @@ In your browser access **localhost** through the port **:3000**
 
 ### 12. Login in the application
 
-To finish this installation guide, perform a login on the application using the following credentials:
+To finish this installation guide, perform a [login](http://localhost:3000/users/sign_in) on the application using the following credentials:
 
 > **username:** _admin@utfpr.edu.br_   
 **password:** _123456_
 
+If all work's as expected, you should be redirected to application Dashboard.
 
 
 ### Before start developing
