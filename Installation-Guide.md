@@ -143,6 +143,6 @@ If all work's as expected, you should be redirected to application Dashboard.
 To improve your knowledge about the application we strongly recommend you to read the [Tips and Hints](https://github.com/MarczalTSIGP/cdms/wiki/Tips-and-Hints). 
 
 
-# To contribute
+# To contribute to the App
 
 If you are interest to contribute for this project, please access [Contribute to the App](https://github.com/MarczalTSIGP/cdms/wiki/2.-Contribute-to-the-app).
