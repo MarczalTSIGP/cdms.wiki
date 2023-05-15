@@ -36,7 +36,7 @@ The output should be something like this:
 
 ----
 
-#### system Tests
+#### System Tests
 
 To run **system tests**, start the **selenium** container running:
 
