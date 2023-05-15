@@ -233,7 +233,7 @@ According to the table above, create a branch to develop your contributions usin
 	49/feat/change-factories-to-use-faker
 
 
-###  Customize your Commits Template
+##  Customize your Commits Template
 
 Acoording to [Convetional Commits](https://www.conventionalcommits.org/pt-br/v1.0.0/) the commit message should be structured as follows:
 
