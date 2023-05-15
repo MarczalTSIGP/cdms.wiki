@@ -83,7 +83,7 @@ Visit the [CDMS Issues](https://github.com/MarczalTSIGP/cdms/issues
 
 ### 4. Create a develop branch 
 
-Choose the appropriate `type` for your contribution and create a new branch following the [Best practices for Developing](https://github.com/MarczalTSIGP/cdms/wiki/Tips-and-Hints#best-pratices-for-developing) guidelines.
+Choose the appropriate `type` for your contribution and create a new branch following the [Best practices for Developing](https://github.com/MarczalTSIGP/cdms/wiki/Tips-and-Hints#best-practices-for-developing) guidelines.
 
 
     $ git checkout -b issue_number/type/issue_description
