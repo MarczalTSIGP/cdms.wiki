@@ -2,26 +2,23 @@
 
 ## About the Project
 
-If you are new to the Certificate and Declaration Management System, a software designed to help colleges manage certificates and statements, we recommend you start with our installation guides. 
+If you are new to the Certificate and Declaration Management System, a software designed to help colleges manage certificates and statements, we recommend you start with our installation guide.
 
-These guides will walk you through the process of setting up the system, ensuring that you have everything you need to get started. 
+This guide will walk you through the process of setting up the application, ensuring that you have everything you need to get started.
 
-Once you have the CDMS up and running, you can contribute to the app by checking out our contribution guidelines. 
+Once you have the CDMS up and running, you can contribute to the app as recommended in the "Contribute to the App" section. We also welcome contributions to the Wiki. Check out our "Contribute to the Wiki" section for more information.
 
-We also welcome contributions to this wiki - check out our "Contribute to the Wiki" section for more information. 
-
-And if you need more instructions, we recommend checking out Tips and Hints.     
+If you need more instructions or want to improve your knowledge about the application, we recommend checking out "Tips and Hints".
+     
 Thanks for joining us on this journey!
 
-- ### [Installation Guide](https://github.com/lucasgeron/cdms/wiki/Installation-Guide)
-- ### [Contribute to the App](https://github.com/TSIDW5/cdms/wiki/2.-Contribute-to-the-app)
-- ### [Contribute to the Wiki](#)
-- ### [Tips and Hints](#) 
-
+- ### [Installation Guide](https://github.com/MarczalTSIGP/cdms/wiki/Installation-Guide)
+- ### [Contribute to the App](https://github.com/MarczalTSIGP/cdms/wiki/2.-Contribute-to-the-app)
+- ### [Contribute to the Wiki](https://github.com/MarczalTSIGP/cdms/wiki/Contribute-to-the-Wiki)
+- ### [Tips and Hints](https://github.com/MarczalTSIGP/cdms/wiki/Tips-and-Hints)
 
 ## Maintainers    
-[Diego Marczal](https://github.com/dmarczal)
-
+[Diego Marczal](https://github.com/dmarczal) ([MarczalTSIGP](https://github.com/MarczalTSIGP))
 
 ## License
 
