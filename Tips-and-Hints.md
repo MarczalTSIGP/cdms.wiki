@@ -258,6 +258,6 @@ To enable this option on your local environment, run the command below:
 
 Feel free to customize your own template however you see fit.
 
-## To contribute
+## To contribute to the App
 
 If you have interesting to contribute for this project, please access [Contribute to the App](https://github.com/MarczalTSIGP/cdms/wiki/2.-Contribute-to-the-app).
