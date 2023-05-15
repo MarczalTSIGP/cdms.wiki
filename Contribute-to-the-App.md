@@ -1,21 +1,21 @@
 We're glad that you are interested in contributing to **CDMS** project.    
 
-**Note:** If you're a student from DW5, and you github account is setup as contribute on [cdms contributor page](https://github.com/MarczalTSIGP/cdms/graphs/contributors), after the [Instalation Guide](https://github.com/MarczalTSIGP/cdms/wiki/Installation-Guide) you can go ahead to step [Developing your Contribution](https://github.com/MarczalTSIGP/cdms/wiki/Contribute-to-the-App#developing-your-contribution), otherwhise, you must setup your own repository to contribute to the app, and finish you environment setup as discribled on instilation guide.
+**Note:** If you're a student from DW5, and you GitHub account is setup as contribute on [cdms contributor page](https://github.com/MarczalTSIGP/cdms/graphs/contributors), after following  the [Instalation Guide](https://github.com/MarczalTSIGP/cdms/wiki/Installation-Guide) you can proceed to the [Developing your Contribution](https://github.com/MarczalTSIGP/cdms/wiki/Contribute-to-the-App#developing-your-contribution) section, otherwhise, you must set up your own forked repository and complete you environment setup as described in the installation guide.
 
 
 ## Setup your repository
 
-**Follow the next step only if your github account aren't set up as authorized contributor page.** 
+**Note:** Follow this section only if your GitHub account aren't set up as authorized contributor, otherwise, jump to [Developing your Contribution](https://github.com/MarczalTSIGP/cdms/wiki/Contribute-to-the-App#developing-your-contribution) section. 
 
-### 1. Fork
+### 1. Fork CDMS repository
 
 Visit [github.com/MarczalTSIGP/cdms](https://github.com/MarczalTSIGP/cdms) and fork it.
 
 ### 2. Cloning your fork
 
-Visit **your github profile** and find the **cmds repository**, than, clone the project in a folder of your preference to start developing:
+Visit your GitHub profile and find the **cmds repository**, then, clone the project into a folder of your preference to begin developing.
 
-If you have ssh set up with git, to clone the cdms project run:
+If you have ssh set up with git, run the following command to clone the CDMS project:
 
     $ git clone git@github.com:YouUser/cdms.git
 
@@ -46,14 +46,14 @@ Result will show remotes like this:
 
 Where:
 
- - The **origin** is your fork. So, you have read and write access on this remote.   
- - The **upstream** is the reference to main CDMS repository.
+ - The **origin** is your fork. You have read and write access to this remote.
+ - The **upstream** is the reference to main CDMS repository. You only have read access on this remote.
 
 ### 6.  Finish the application setup
 
-Finish you application environments setup following the steps from [Instalattion Guide - Build the Containers](https://github.com/MarczalTSIGP/cdms/wiki/Installation-Guide#5-build-the-containers) 
+Finish your application environment setup by following the steps in the [Instalattion Guide - Build the Containers](https://github.com/MarczalTSIGP/cdms/wiki/Installation-Guide#5-build-the-containers) 
 
-Once your application is running, you're ready to contribute to the project.
+Once your application is up and running, you are ready to contribute to the project.
 
 
 ## Developing your contribution
@@ -70,8 +70,7 @@ Once your application is running, you're ready to contribute to the project.
 ### 3. Specify your contribution
 
 Visit the [CDMS Issues](https://github.com/MarczalTSIGP/cdms/issues
-), than, choose a pick from backlog or create a new one for whats you intent to contribute.
-
+), than, choose a task from backlog or create a new one for whats you intent to contribute.
 
 - The title of the issue should be used as `issue_description`
 - The number of the issue should be used as `issue_number`
@@ -91,7 +90,7 @@ As you work on your branch, keep in mind that your GitHub account will be linked
 
 It's important to remember that your code will be reviewed by other developers, so it's crucial that it is clean and well-organized. 
 
-> **You must write tests for the code you developed.**
+**To send you contribution, you must write tests for the code you developed.**
 
 ## Test your Code
 
@@ -99,7 +98,7 @@ To test your code before submit it, follow the steps described below
 
 ### 1. Start the Tests Container
 
-**Note:** Make sure docker is running on your computer and your terminal is open at the cdms project folder.
+**Note:** Make sure Docker is running on your computer, and your terminal is open at the cdms project folder.
 
 	docker compose up tests -d 
 
@@ -113,7 +112,7 @@ For more details about **code quality**, please visit [Tips and Hints - Check th
 
 ### 3. Run the tests
 
-**Note:** The container's **tests** and **selenium** must be up and running on Docker.
+**Note:** The container's **`tests`** and **`selenium`** must be up and running on Docker.
 
 To start the **selenium container**, run the following command:
 
@@ -128,7 +127,7 @@ Then, to run all the tests, run the command line below:
 
 For more details about **running tests**, please visit [Tips and Hints - Run Tests](https://github.com/MarczalTSIGP/cdms/wiki/Tips-and-Hints#2-run-tests)
 
-> **Make sure that all tests pass before submitting your contribution via pull request.**
+**Make sure that all tests pass before submitting your contribution via pull request.**
 
 ## Sending Pull Request
 
@@ -140,12 +139,16 @@ Pull Request (PR) is used after developing to send a request to add contribution
     $ git add .
     
 
-### 2. Commit and set message to define what was done
+### 2. Commit your code
+
+Commit your code and set message to define what was done through the command
 
     $ git commit -m "message"
     
 
-### 3. Update your local repository from upstream and send to fork
+### 3. Update your local repository 
+
+Update your local repository from upstream and push the changes to your fork
 
     $ git checkout master
     $ git pull upstream master
@@ -154,25 +157,32 @@ Pull Request (PR) is used after developing to send a request to add contribution
 
 ### 4. Rebase your branch
 
+Rebase your branch to avoid conflicts
+
     $ git checkout your-branch
     $ git rebase master
     
 
 ### 5. Send your contribution to your repository
 
+Push your branch to your repository
+
     $ git push -u origin your-branch
     
 
 ### 6. Compare & pull request button
 
-  Once you push the changes to your repository, the Compare & pull request button will appear in GitHub. Click on it.
+  After pushing your changes to your repository, the **Compare & Pull Request** button will appear in GitHub.    
+  Click on it.
   
 
 ### 7. Open a pull request
 
-Open a pull request by clicking the **Create pull request** button. This allows the repo's maintainers to review your contribution. From here, they can merge it if it is good, or they may ask you to make some changes.
+Open a pull request by clicking the **Create pull request** button. Your contribution will be reviewed by repo's maintainers and if accepted, it will be merged into the main repository. 
+
+As a best practice, it's recommended that you write a brief description of what you did and include your thoughts and considerations on the code you developed. This helps reviewers understand your changes and ensures that the code is consistent with the project's goals and standards.
 
 
 ## To contribute to the Wiki
 
-If you have interesting to contribute for the Wiki of this project, please access [Contribute to the Wiki](https://github.com/lucasgeron/cdms/wiki/Contribute-to-the-Wiki).
+If you have interesting to contribute for the Wiki of this project, please access [Contribute to the Wiki](https://github.com/MarczalTSIGP/cdms/wiki/Contribute-to-the-Wiki).
