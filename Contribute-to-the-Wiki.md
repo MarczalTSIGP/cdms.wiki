@@ -1,23 +1,18 @@
-We hope you are interested in contributing to **Wiki CDMS project**.    
-We are waiting for you!
+We're glad that you are interested in contributing to **CDMS Wiki** project.
+
 
 ### 1. Fork the project
 
-The first step is to fork the project as describled on [Setup your repository](https://github.com/lucasgeron/cdms/wiki/Contribute-to-the-App#setup-your-repository).
+The first step is fork the CDMS project as described in [Setup your repository](https://github.com/MarczalTSIGP/cdms/wiki/Contribute-to-the-App#setup-your-repository).
 
 
 ### 2. Cloning The Wiki
 
-Run the command bellow to clone the **your cdms wiki project** 
-
-If you have ssh set up with git, to clone the cdms project run:
-
-	$ git@github.com:YouUser/cdms.wiki.git
-
-otherwise
+Once your forked repository is set up, run the command bellow to clone **CDMS Wiki project** 
 
 	$ git clone https://github.com/YouUser/cdms.wiki.git
 
+**Note:** ssh will not work as expected. You must use clone the repo by https.  
 
 ### 3. Access the wiki folder
 
@@ -25,70 +20,93 @@ Access the Wiki folder:
 
 	$ cd cdms.wiki    
 
-### 5. Adding reference to main CDMS repository
+    
+### 4. Develop your Wiki
 
-    $ git remote add upstream https://github.com/lucasgeron/cdms.wiki.git
+**Note:** Github Wiki not support branches. You must work on master branch.
+
+Develop your Wiki pages and updates as you want.
+
+
+#### About Link References
+
+It's important to keep in mind that this wiki will be hosted on MarczalTSIGP/cdms, so when you create a new page or update a document with a related link in the wiki, you should reference the correct path to the project, even if it hasn't been created yet.
+
+
+### 5. Add all changes
+
+    $ git add .
     
 
-### 6. Show all repositories in your git instance with this command:
+### 6. Commit and set message to define what was done
+
+    $ git commit -m "message"
+    
+    
+### 7. Submit changes to your forked CDMS Repositoty
+
+  $ git push -u origin master
+
+Now, your forked wiki repository should be updated with your contribution.
+
+### 8. Submit changes to CDMS Repository
+
+When you're ready to submit, you need to open an issue [CDMS Issues](https://github.com/MarczalTSIGP/cdms/issues) and provide the following:
+
+- Link to your repository.
+- Description to the change you've done.
+
+That's all. Soon, the maintainers of the project or some student of DW5 will review you request and include your code if he's been aproved. 
+
+
+## How to update Wiki (for Maintainers)
+
+**Note:** The steps described below will only work as expected if your GitHub account is set up as a CDMS Contributor.
+
+### 1. Clone the updated repo
+
+On a directory of your preference, clone the updated wiki
+
+	$ git clone updated_wiki_url
+    
+
+### 2. Adding reference to main CDMS repository
+
+    $ git remote add upstream https://github.com/MarczalTSIGP/cdms.wiki.git
+    
+
+### 3. Show all repositories in your git instance with this command:
 
     $ git remote -v
 
 Result will show remotes like this:
 
-    origin	git@github.com:yourUser/cdms.wiki.git (fetch)
-    origin	git@github.com:yourUser/cdms.wiki.git (push)
-    upstream	git@github.com:lucasgeron/cdms.wiki.git (fetch)
-    upstream	git@github.com:lucasgeron/cdms.wiki.git (push)
-
-Where:
-
- - The **origin** is your fork. So, you have read and write access on this remote.   
- - The **upstream** is the reference to main CDMS repository. So, you only have read access on this remote.
+    origin	 https://github.com/yourUser/test.wiki.git  (fetch)
+    origin	 https://github.com/yourUser/test.wiki.git  (push)
+    upstream	 https://github.com/MarczalTSIGP/test.wiki.git (fetch)
+    upstream	 https://github.com/MarczalTSIGP/test.wiki.git  (push)
 
 
-### 7. Go to the master branch
+### 4. Go to the master branch
 
     $ git checkout master
+    
 
-### 8. Update the origin and upstream repositories
+### 5. Update the origin and upstream repositories
 
     $ git pull upstream master && git push origin master
-
-    
-### 9. Develop your code
-
-**Note:** Github Wiki not support branches. You must work on main branch.
-
-Develop your Wiki pages and updates as you want.
-
-### 10. Add all changes
-
-    $ git add .
     
 
-### 11. Commit and set message to define what was done
+### 6. Send changes to CDMS Repository
 
-    $ git commit -m "message"
+**Note**: Review the wiki before pushing it. It's important to make sure that all updates are correct and relevant to the application. If everything is correct, run the command below. Otherwise, consider updating the wiki manually.
+
+	$ git push upstream master
     
-    
-### 12. Submit changes to the CDMS Repositoty
 
-When you're ready to submit, you need to open an issue [cdms issues page](https://github.com/MarczalTSIGP/cdms/issues) and provide the following:
+To confirm the updates, check the [CDMS Wiki](https://github.com/MarczalTSIGP/cdms/wiki) 
 
-- Link to your repository.
-- Description to the change you've done.
-
-### 13. Sending Pull Request
-
-With the `issue_number` and `issue_description` set up, you must create a PR and add your files. 
-
-That's all. Soon, the maintender of the project or some student of DW5 will review you issue and include your code if he's been aproved. 
-
-## About Link References
-
-It's important that you take in mind that this wiki will be hosted on `MarczalTSIGP/cdms`, so when you develop a new page or update a document with a related link in the wiki, you should reference the right path to the project, even when it's not created yet, before the merge.
 
 ## To Tips and Hints
 
-If you have interesting to improve you knowledge about this project, please access [Tips and Hints](https://github.com/lucasgeron/cdms/wiki/Tips-and-Hints).
+If you have interesting to improve you knowledge about this project, access [Tips and Hints](https://github.com/MarczalTSIGP/cdms/wiki/Tips-and-Hints).
