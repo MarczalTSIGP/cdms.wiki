@@ -38,18 +38,22 @@ It's important to keep in mind that this wiki will be hosted on MarczalTSIGP/cdm
     $ git add .
     
 
-### 6. Commit and set message to define what was done
+### 6. Commit updates 
+
+Commit your updates and set message to define what was done
 
     $ git commit -m "message"
     
     
-### 7. Submit changes to your forked CDMS Repositoty
+### 7. Submit changes to fork
+
+Submit changes to your forked CDMS Repositoty
 
   $ git push -u origin master
 
 Now, your forked wiki repository should be updated with your contribution.
 
-### 8. Submit changes to CDMS Repository
+### 8. Submit changes to CDMS
 
 When you're ready to submit, you need to open an issue [CDMS Issues](https://github.com/MarczalTSIGP/cdms/issues) and provide the following:
 
@@ -59,23 +63,25 @@ When you're ready to submit, you need to open an issue [CDMS Issues](https://git
 That's all. Soon, the maintainers of the project or some student of DW5 will review you request and include your code if he's been aproved. 
 
 
-## How to update Wiki (for Maintainers)
+## Update Wiki (for Maintainers)
 
 **Note:** The steps described below will only work as expected if your GitHub account is set up as a CDMS Contributor.
 
-### 1. Clone the updated repo
+### 1. Cloning The updated Wiki
 
 On a directory of your preference, clone the updated wiki
 
 	$ git clone updated_wiki_url
     
 
-### 2. Adding reference to main CDMS repository
+### 2. Adding reference to CDMS
 
     $ git remote add upstream https://github.com/MarczalTSIGP/cdms.wiki.git
     
 
-### 3. Show all repositories in your git instance with this command:
+### 3. Check remotes
+
+Show all repositories in your git instance with this command:
 
     $ git remote -v
 
@@ -92,12 +98,14 @@ Result will show remotes like this:
     $ git checkout master
     
 
-### 5. Update the origin and upstream repositories
+### 5. Update the repositories
+
+Update the origin and upstream repositories
 
     $ git pull upstream master && git push origin master
     
 
-### 6. Send changes to CDMS Repository
+### 6. Send changes to CDMS
 
 **Note**: Review the wiki before pushing it. It's important to make sure that all updates are correct and relevant to the application. If everything is correct, run the command below. Otherwise, consider updating the wiki manually.
 
