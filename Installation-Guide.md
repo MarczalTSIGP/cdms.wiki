@@ -18,7 +18,7 @@ Use the commands below to create and access the new folder:
 
 ### 3. Clone the project
 
-**Note:** If you intend to contribute to this project, consider follow [Setup your Repository](https://github.com/lucasgeron/cdms/wiki/Contribute-to-the-App#setup-your-repository) guide. If you intention is just run the application, follow the steps bellow.
+**Note:** If you intend to contribute to this project, consider follow [Setup your Repository](https://github.com/MarczalTSIGP/cdms/wiki/Contribute-to-the-App#setup-your-repository) guide. If your intent is just run the application, follow the steps below.
 
 If you have ssh set up with git, to clone the cdms project run:
 
@@ -26,7 +26,7 @@ If you have ssh set up with git, to clone the cdms project run:
     
 otherwise    
 
-    $ git clone git@github.com:TSIDW5/cdms.git
+    $ git clone git@github.com:MarczalTSIGP/cdms.git
     
 
 ### 4. Access the project folder
@@ -113,6 +113,8 @@ In your browser access **localhost** through the port **:3000**
 
 * [http://localhost:3000](http://localhost:3000) 
 
+
+
 ### 12. Login in the application
 
 To finish this installation guide, perform a login on the application using the following credentials:
@@ -124,9 +126,9 @@ To finish this installation guide, perform a login on the application using the 
 
 ### Before start developing
 
-To improve your knowledge about the application we strongly recommend you to read the [Tips and Hints](https://github.com/lucasgeron/cdms/wiki/Tips-and-Hints). 
+To improve your knowledge about the application we strongly recommend you to read the [Tips and Hints](https://github.com/MarczalTSIGP/cdms/wiki/Tips-and-Hints). 
 
 
 # To contribute
 
-If you have interesting to contribute for this project, please access [Contribute to the App](https://github.com/MarczalTSIGP/cdms/wiki/2.-Contribute-to-the-app).
+If you are interest to contribute for this project, please access [Contribute to the App](https://github.com/MarczalTSIGP/cdms/wiki/2.-Contribute-to-the-app).
