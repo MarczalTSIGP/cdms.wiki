@@ -5,7 +5,7 @@ We're glad that you are interested in contributing to **CDMS** project.
 
 ## Setup your repository
 
-Follow the next step only if your github account aren't set up as authorized contributor page. 
+**Follow the next step only if your github account aren't set up as authorized contributor page.** 
 
 ### 1. Fork
 
