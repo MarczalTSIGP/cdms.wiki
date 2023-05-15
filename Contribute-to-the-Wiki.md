@@ -49,7 +49,7 @@ Commit your updates and set message to define what was done
 
 Submit changes to your forked CDMS Repositoty
 
-  $ git push -u origin master
+    $ git push -u origin master
 
 Now, your forked wiki repository should be updated with your contribution.
 
