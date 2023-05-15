@@ -109,8 +109,9 @@ Update the origin and upstream repositories
 
 **Note**: Review the wiki before pushing it. It's important to make sure that all updates are correct and relevant to the application. If everything is correct, run the command below. Otherwise, consider updating the wiki manually.
 
-	$ git push upstream master
+	$ git push upstream master 
     
+**Note:** May you have to use `--force` to update wiki successfully. This supposed to happen when a page is added or removed.
 
 To confirm the updates, check the [CDMS Wiki](https://github.com/MarczalTSIGP/cdms/wiki) 
 
