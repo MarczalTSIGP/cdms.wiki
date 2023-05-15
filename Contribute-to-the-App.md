@@ -28,12 +28,16 @@ otherwise
     $ cd cdms
     
 
-### 4. Adding reference to main CDMS repository
+### 4. Adding reference to CDMS
+
+Adding reference to main CDMS repository
 
     $ git remote add upstream https://github.com/MarczalTSIGP/cdms.git
     
 
-### 5. Show all repositories in your git instance with this command:
+### 5. Check remotes
+
+Show all repositories in your git instance with this command:
 
     $ git remote -v
 
@@ -63,7 +67,9 @@ Once your application is up and running, you are ready to contribute to the proj
 
     $ git checkout master
 
-### 2. Update the origin and upstream repositories
+### 2. Update the repositories
+
+Update the origin and upstream repositories
 
     $ git pull upstream master && git push origin master
     
@@ -75,7 +81,7 @@ Visit the [CDMS Issues](https://github.com/MarczalTSIGP/cdms/issues
 - The title of the issue should be used as `issue_description`
 - The number of the issue should be used as `issue_number`
 
-### 4. Create a branch to develop your contribution
+### 4. Create a develop branch 
 
 Choose the appropriate `type` for your contribution and create a new branch following the [Best practices for Developing](https://github.com/MarczalTSIGP/cdms/wiki/Tips-and-Hints#best-pratices-for-developing) guidelines.
 
@@ -146,7 +152,7 @@ Commit your code and set message to define what was done through the command
     $ git commit -m "message"
     
 
-### 3. Update your local repository 
+### 3. Update your repository 
 
 Update your local repository from upstream and push the changes to your fork
 
@@ -163,14 +169,14 @@ Rebase your branch to avoid conflicts
     $ git rebase master
     
 
-### 5. Send your contribution to your repository
+### 5. Push your contribution
 
-Push your branch to your repository
+Send your contribution to your repository
 
     $ git push -u origin your-branch
     
 
-### 6. Compare & pull request button
+### 6. Compare & pull request 
 
   After pushing your changes to your repository, the **Compare & Pull Request** button will appear in GitHub.    
   Click on it.
