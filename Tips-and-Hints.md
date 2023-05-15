@@ -178,7 +178,7 @@ The output after the run should be something like this:
 **Important:** Make sure to not use this command only in production environment.
 
 
-## Simplify docker compose commands 
+## Simplify Docker commands 
 
 
 Developing with Docker can be stressful due to the long syntax commands required to perform simple tasks. To alleviate this, we strongly recommend setting up bash aliases or functions to reduce the amount of typing required.
@@ -233,7 +233,7 @@ According to the table above, create a branch to develop your contributions usin
 	49/feat/change-factories-to-use-faker
 
 
-##  Customize your Commits Template
+##  Customize your Commits
 
 Acoording to [Convetional Commits](https://www.conventionalcommits.org/pt-br/v1.0.0/) the commit message should be structured as follows:
 
