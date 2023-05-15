@@ -211,7 +211,7 @@ To finish, re-open your terminal and it will be working.
 Feel free to edit your own aliases and create your own custom functions.
 
 
-## Best pratices for Developing
+## Best practices for Developing
 
 
 | Type | MUST be used when a commit |
