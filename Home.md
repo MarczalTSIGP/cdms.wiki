@@ -13,7 +13,7 @@ If you need more instructions or want to improve your knowledge about the applic
 Thanks for joining us on this journey!
 
 - ### [Installation Guide](https://github.com/MarczalTSIGP/cdms/wiki/Installation-Guide)
-- ### [Contribute to the App](https://github.com/MarczalTSIGP/cdms/wiki/2.-Contribute-to-the-app)
+- ### [Contribute to the App](https://github.com/MarczalTSIGP/cdms/wiki/Contribute-to-the-app)
 - ### [Contribute to the Wiki](https://github.com/MarczalTSIGP/cdms/wiki/Contribute-to-the-Wiki)
 - ### [Tips and Hints](https://github.com/MarczalTSIGP/cdms/wiki/Tips-and-Hints)
 
